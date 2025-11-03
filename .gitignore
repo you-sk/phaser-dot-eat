@@ -1,0 +1,20 @@
+# Claude Code設定フォルダ
+.claude/
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログファイル
+*.log
+npm-debug.log*
+
+# 依存関係（将来的にnpmを使う場合）
+node_modules/
