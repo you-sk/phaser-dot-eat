@@ -1,22 +1,3 @@
-// ゲーム設定
-const config = {
-    type: Phaser.AUTO,
-    width: 800,
-    height: 600,
-    parent: 'game-container',
-    backgroundColor: '#000',
-    physics: {
-        default: 'arcade',
-        arcade: {
-            gravity: { y: 0 },
-            debug: false
-        }
-    },
-    scene: [StartScene, GameScene]
-};
-
-const game = new Phaser.Game(config);
-
 // 定数
 const TILE_SIZE = 40;
 const LEVEL = [
@@ -504,3 +485,22 @@ class GameScene extends Phaser.Scene {
         }
     }
 }
+
+// ゲーム設定（クラス定義の後に配置）
+const config = {
+    type: Phaser.AUTO,
+    width: 800,
+    height: 600,
+    parent: 'game-container',
+    backgroundColor: '#000',
+    physics: {
+        default: 'arcade',
+        arcade: {
+            gravity: { y: 0 },
+            debug: false
+        }
+    },
+    scene: [StartScene, GameScene]
+};
+
+const game = new Phaser.Game(config);
