@@ -128,6 +128,7 @@ function create() {
     this.physics.add.existing(player);
     player.body.setCollideWorldBounds(true);
     player.body.setCircle(15);
+    player.body.setOffset(-15, -15); // グラフィックスと物理ボディの位置を合わせる
     player.speed = 200;
     player.direction = 0;
 
